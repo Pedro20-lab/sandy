@@ -1,0 +1,165 @@
+:root {
+    --bg: #f8f7fb;
+    --text: #261a3e;
+    --muted: #786d8f;
+    --primary: #5f3dc4;
+    --card: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.hero {
+    padding: 1.5rem 6vw 4rem;
+    background: radial-gradient(circle at top right, #e6dcff, #f8f7fb 60%);
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.top-links a {
+    margin-left: 1rem;
+    text-decoration: none;
+    color: var(--muted);
+}
+
+.hero-content {
+    max-width: 620px;
+    margin-top: 4rem;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--primary);
+    font-size: 0.85rem;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+    margin: 0 0 0.75rem;
+}
+
+.hero-copy {
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+}
+
+.cta, .card a, button {
+    display: inline-block;
+    background: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    padding: 0.65rem 1.2rem;
+    border-radius: 999px;
+    border: none;
+    font-weight: 600;
+}
+
+.section {
+    padding: 3rem 6vw;
+}
+
+.section.muted {
+    background: #efeafc;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 1rem;
+    box-shadow: 0 8px 20px rgba(48, 24, 96, 0.08);
+}
+
+.card p {
+    color: var(--muted);
+    margin-bottom: 1rem;
+}
+
+.dress-preview,
+.product-image {
+    width: 100%;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+}
+
+.dress-preview {
+    height: 220px;
+    margin-bottom: 1rem;
+}
+
+.product-page {
+    padding: 2rem 6vw;
+}
+
+.back {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.product-layout {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: minmax(260px, 420px) minmax(260px, 520px);
+    gap: 2rem;
+    align-items: start;
+}
+
+.product-image {
+    height: 520px;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.rose {
+    background-image: linear-gradient(140deg, #f7afc2, #cf5f83);
+}
+
+.sky {
+    background-image: linear-gradient(140deg, #9ec9ff, #4f8be2);
+}
+
+.noir {
+    background-image: linear-gradient(140deg, #4e4955, #14161f);
+}
+
+@media (max-width: 800px) {
+    .product-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 360px;
+    }
+}
